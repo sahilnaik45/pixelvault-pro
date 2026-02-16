@@ -1,0 +1,5 @@
+@'
+python-3.11.0
+'@ | Set-Content -Path "runtime.txt" -Encoding ASCII
+
+Write-Host "runtime.txt created!" -ForegroundColor Green

@@ -1,0 +1,46 @@
+@'
+# Virtual Environment - IMPORTANT!
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Uploaded/Converted files
+uploads/*
+converted/*
+!uploads/.gitkeep
+!converted/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Environment
+*.log
+.env
+.env.local
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Large files
+*.dll
+*.so
+*.dylib
+'@ | Out-File -FilePath .gitignore -Encoding utf8
