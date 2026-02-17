@@ -148,13 +148,49 @@
                                 </label>
                                 <p class="option-desc">AI-powered background removal (PNG/WebP)</p>
                             </div>
-                            <div class="option-group">
-                                <label class="option-switch">
-                                    <input type="checkbox" id="auto-enhance">
-                                    <span class="switch-slider"></span>
-                                    <span class="option-label"><i class="bi bi-magic"></i> Auto Enhance</span>
-                                </label>
-                            </div>
+<div class="option-group" id="upscale-option">
+    <label class="slider-label">
+        <i class="bi bi-arrows-fullscreen"></i> AI Upscale
+        <span class="option-badge">AI</span>
+    </label>
+    <select id="upscale-select" class="custom-select">
+        <option value="none">No Upscale</option>
+        <option value="2x">2x</option>
+        <option value="4x">4x</option>
+        <option value="hd">HD (1920x1080)</option>
+        <option value="2k">2K (2560x1440)</option>
+        <option value="4k">4K (3840x2160)</option>
+        <option value="8k">8K (7680x4320)</option>
+        <option value="16k">16K (15360x8640)</option>
+    </select>
+</div>
+
+<!-- HDR Effect -->
+<div class="option-group">
+    <label class="option-switch">
+        <input type="checkbox" id="hdr">
+        <span class="switch-slider"></span>
+        <span class="option-label"><i class="bi bi-sun"></i> HDR Effect</span>
+    </label>
+</div>
+
+<!-- Sepia -->
+<div class="option-group">
+    <label class="option-switch">
+        <input type="checkbox" id="sepia">
+        <span class="switch-slider"></span>
+        <span class="option-label"><i class="bi bi-palette2"></i> Sepia Tone</span>
+    </label>
+</div>
+
+<!-- Vignette -->
+<div class="option-group">
+    <label class="option-switch">
+        <input type="checkbox" id="vignette">
+        <span class="switch-slider"></span>
+        <span class="option-label"><i class="bi bi-circle"></i> Vignette</span>
+    </label>
+</div>
                             <div class="option-group">
                                 <label class="option-switch">
                                     <input type="checkbox" id="grayscale">
